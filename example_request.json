@@ -1,0 +1,12 @@
+{
+  "country": "Egypt",
+  "system": "irrigated",
+  "language": "Arabic",
+  "crop": "wheat",
+  "question": "When should I irrigate my wheat field?",
+  "lat": 30.10,
+  "lon": 31.20,
+  "field_id": "EGY_FIELD_001",
+  "crop_stage": "flowering",
+  "sowing_date": "2026-11-20"
+}

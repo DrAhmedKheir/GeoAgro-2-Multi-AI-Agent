@@ -1,0 +1,5 @@
+Wheat irrigation management should combine crop stage, soil water holding capacity, rainfall forecast,
+soil moisture observations, salinity risk, and expected evapotranspiration. During flowering and grain filling,
+water stress can strongly reduce yield. In irrigated systems, irrigation timing should be adjusted using soil
+moisture, ET0 and rainfall forecast. In saline soils, leaching requirements may increase water needs, but this
+must be balanced against water scarcity and drainage conditions.
