@@ -1,0 +1,1142 @@
+{
+ "nominal": [
+  {
+   "rule": {
+    "regret": 13.673149594393353,
+    "total_cost": 13.673149594393353,
+    "coverage": 1.0,
+    "harmful_rate": 0.2004,
+    "harmful_given_release": 0.2004,
+    "harmful_small": 0.1997291807718348,
+    "harmful_large": 0.2013685239491691,
+    "harmful_highC": 0.26652221018418204,
+    "water": 13.272,
+    "drain": 0.7196253387464882,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.0401866382807405,
+    "total_cost": 5.0401866382807405,
+    "coverage": 1.0,
+    "harmful_rate": 0.0672,
+    "harmful_given_release": 0.0672,
+    "harmful_small": 0.06567366283006093,
+    "harmful_large": 0.06940371456500488,
+    "harmful_highC": 0.07475622968580715,
+    "water": 17.376,
+    "drain": 1.270943854843964,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.271692479149268,
+    "total_cost": 5.219692479149267,
+    "coverage": 0.9368,
+    "harmful_rate": 0.0452,
+    "harmful_given_release": 0.04824935952177626,
+    "harmful_small": 0.044008124576844956,
+    "harmful_large": 0.0469208211143695,
+    "harmful_highC": 0.04875406283856988,
+    "water": 16.608,
+    "drain": 1.0746960583658334,
+    "states": {
+     "ADVISE": 0.9368,
+     "EXPERT": 0.0632
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.7893528596910357,
+    "total_cost": 7.602552859691036,
+    "coverage": 0.7676,
+    "harmful_rate": 0.0236,
+    "harmful_given_release": 0.030745179781136008,
+    "harmful_small": 0.01963439404197698,
+    "harmful_large": 0.02932551319648094,
+    "harmful_highC": 0.01733477789815818,
+    "water": 16.376,
+    "drain": 0.9684992704849188,
+    "states": {
+     "ABSTAIN": 0.0224,
+     "ADVISE": 0.526,
+     "CONDITIONAL": 0.0072,
+     "EXPERT": 0.21,
+     "GUARDED": 0.2344
+    },
+    "acquire_rate": 0.3316
+   }
+  },
+  {
+   "rule": {
+    "regret": 13.768299564294924,
+    "total_cost": 13.768299564294924,
+    "coverage": 1.0,
+    "harmful_rate": 0.198,
+    "harmful_given_release": 0.198,
+    "harmful_small": 0.18860510805500982,
+    "harmful_large": 0.21274409044193218,
+    "harmful_highC": 0.24757804090419805,
+    "water": 13.38,
+    "drain": 0.6505338946643906,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 4.5671261436184265,
+    "total_cost": 4.5671261436184265,
+    "coverage": 1.0,
+    "harmful_rate": 0.062,
+    "harmful_given_release": 0.062,
+    "harmful_small": 0.06548788474132286,
+    "harmful_large": 0.0565262076053443,
+    "harmful_highC": 0.06458557588805167,
+    "water": 17.512,
+    "drain": 1.1087659945568935,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 3.962005900399743,
+    "total_cost": 4.892005900399743,
+    "coverage": 0.938,
+    "harmful_rate": 0.0416,
+    "harmful_given_release": 0.044349680170575695,
+    "harmful_small": 0.04518664047151277,
+    "harmful_large": 0.03597122302158273,
+    "harmful_highC": 0.04090419806243272,
+    "water": 16.74,
+    "drain": 0.8919531061020701,
+    "states": {
+     "ADVISE": 0.938,
+     "EXPERT": 0.062
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.514941147246822,
+    "total_cost": 7.255741147246823,
+    "coverage": 0.7732,
+    "harmful_rate": 0.018,
+    "harmful_given_release": 0.023279875840662184,
+    "harmful_small": 0.014407334643091027,
+    "harmful_large": 0.023638232271325797,
+    "harmful_highC": 0.006458557588805167,
+    "water": 16.26,
+    "drain": 0.7072516288439237,
+    "states": {
+     "ABSTAIN": 0.0196,
+     "ADVISE": 0.5384,
+     "CONDITIONAL": 0.0056,
+     "EXPERT": 0.2072,
+     "GUARDED": 0.2292
+    },
+    "acquire_rate": 0.3164
+   }
+  },
+  {
+   "rule": {
+    "regret": 13.855368544868435,
+    "total_cost": 13.855368544868435,
+    "coverage": 1.0,
+    "harmful_rate": 0.1964,
+    "harmful_given_release": 0.1964,
+    "harmful_small": 0.19790986283474854,
+    "harmful_large": 0.19401444788441694,
+    "harmful_highC": 0.24944812362030905,
+    "water": 12.804,
+    "drain": 0.6530508390080563,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 4.887584979286922,
+    "total_cost": 4.887584979286922,
+    "coverage": 1.0,
+    "harmful_rate": 0.0636,
+    "harmful_given_release": 0.0636,
+    "harmful_small": 0.06270411495754409,
+    "harmful_large": 0.06501547987616099,
+    "harmful_highC": 0.07505518763796909,
+    "water": 17.456,
+    "drain": 1.1415074612939249,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.054484959618844,
+    "total_cost": 5.104484959618845,
+    "coverage": 0.93,
+    "harmful_rate": 0.0424,
+    "harmful_given_release": 0.04559139784946237,
+    "harmful_small": 0.041149575440888306,
+    "harmful_large": 0.04437564499484004,
+    "harmful_highC": 0.04194260485651214,
+    "water": 16.792,
+    "drain": 0.9429111262724744,
+    "states": {
+     "ADVISE": 0.93,
+     "EXPERT": 0.07
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.554740587512698,
+    "total_cost": 7.461540587512697,
+    "coverage": 0.7596,
+    "harmful_rate": 0.0216,
+    "harmful_given_release": 0.02843601895734597,
+    "harmful_small": 0.014369693011103853,
+    "harmful_large": 0.033023735810113516,
+    "harmful_highC": 0.012141280353200883,
+    "water": 16.292,
+    "drain": 0.770664775807651,
+    "states": {
+     "ABSTAIN": 0.0248,
+     "ADVISE": 0.5308,
+     "CONDITIONAL": 0.008,
+     "EXPERT": 0.2156,
+     "GUARDED": 0.2208
+    },
+    "acquire_rate": 0.3364
+   }
+  },
+  {
+   "rule": {
+    "regret": 13.298914149319142,
+    "total_cost": 13.298914149319142,
+    "coverage": 1.0,
+    "harmful_rate": 0.184,
+    "harmful_given_release": 0.184,
+    "harmful_small": 0.1712744436952124,
+    "harmful_large": 0.2025565388397247,
+    "harmful_highC": 0.23406593406593407,
+    "water": 13.14,
+    "drain": 0.5826522958598662,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.189321367338011,
+    "total_cost": 5.189321367338011,
+    "coverage": 1.0,
+    "harmful_rate": 0.0672,
+    "harmful_given_release": 0.0672,
+    "harmful_small": 0.06810519217801753,
+    "harmful_large": 0.06588003933136677,
+    "harmful_highC": 0.07472527472527472,
+    "water": 17.932,
+    "drain": 1.166550687909947,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.356221444049074,
+    "total_cost": 5.418221444049075,
+    "coverage": 0.9292,
+    "harmful_rate": 0.0416,
+    "harmful_given_release": 0.04476969436074042,
+    "harmful_small": 0.045178691840863115,
+    "harmful_large": 0.03638151425762045,
+    "harmful_highC": 0.04725274725274725,
+    "water": 16.96,
+    "drain": 0.9221411643661506,
+    "states": {
+     "ADVISE": 0.9292,
+     "EXPERT": 0.0708
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.9354777338898623,
+    "total_cost": 7.687477733889862,
+    "coverage": 0.7644,
+    "harmful_rate": 0.022,
+    "harmful_given_release": 0.02878074306645735,
+    "harmful_small": 0.016857720836142953,
+    "harmful_large": 0.029498525073746312,
+    "harmful_highC": 0.014285714285714285,
+    "water": 16.408,
+    "drain": 0.7052642193539058,
+    "states": {
+     "ABSTAIN": 0.03,
+     "ADVISE": 0.5264,
+     "CONDITIONAL": 0.0092,
+     "EXPERT": 0.2056,
+     "GUARDED": 0.2288
+    },
+    "acquire_rate": 0.334
+   }
+  },
+  {
+   "rule": {
+    "regret": 13.545266637146014,
+    "total_cost": 13.545266637146014,
+    "coverage": 1.0,
+    "harmful_rate": 0.1896,
+    "harmful_given_release": 0.1896,
+    "harmful_small": 0.19150370869858396,
+    "harmful_large": 0.18682399213372664,
+    "harmful_highC": 0.2537154989384289,
+    "water": 13.272,
+    "drain": 0.6502853694366497,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 4.875904566111745,
+    "total_cost": 4.875904566111745,
+    "coverage": 1.0,
+    "harmful_rate": 0.0644,
+    "harmful_given_release": 0.0644,
+    "harmful_small": 0.05529332434254889,
+    "harmful_large": 0.0776794493608653,
+    "harmful_highC": 0.06900212314225053,
+    "water": 17.688,
+    "drain": 1.1715542722063215,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.05872334523745,
+    "total_cost": 5.20472334523745,
+    "coverage": 0.9236,
+    "harmful_rate": 0.0392,
+    "harmful_given_release": 0.04244261585101776,
+    "harmful_small": 0.031018206338503034,
+    "harmful_large": 0.051130776794493606,
+    "harmful_highC": 0.03503184713375796,
+    "water": 17.032,
+    "drain": 0.9687300368136166,
+    "states": {
+     "ADVISE": 0.9236,
+     "EXPERT": 0.0764
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.550715098598967,
+    "total_cost": 7.336315098598966,
+    "coverage": 0.7596,
+    "harmful_rate": 0.0184,
+    "harmful_given_release": 0.02422327540810953,
+    "harmful_small": 0.010114632501685773,
+    "harmful_large": 0.03048180924287119,
+    "harmful_highC": 0.008492569002123142,
+    "water": 16.712,
+    "drain": 0.8380295967359587,
+    "states": {
+     "ABSTAIN": 0.0316,
+     "ADVISE": 0.5212,
+     "CONDITIONAL": 0.0052,
+     "EXPERT": 0.2088,
+     "GUARDED": 0.2332
+    },
+    "acquire_rate": 0.3268
+   }
+  },
+  {
+   "rule": {
+    "regret": 13.14584972135812,
+    "total_cost": 13.14584972135812,
+    "coverage": 1.0,
+    "harmful_rate": 0.1832,
+    "harmful_given_release": 0.1832,
+    "harmful_small": 0.1804910418049104,
+    "harmful_large": 0.18731117824773413,
+    "harmful_highC": 0.2424916573971079,
+    "water": 13.056,
+    "drain": 0.7330446113037393,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 4.985352448072922,
+    "total_cost": 4.985352448072922,
+    "coverage": 1.0,
+    "harmful_rate": 0.0652,
+    "harmful_given_release": 0.0652,
+    "harmful_small": 0.0710019907100199,
+    "harmful_large": 0.05639476334340383,
+    "harmful_highC": 0.07341490545050056,
+    "water": 17.536,
+    "drain": 1.2307433545493809,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.20154528588409,
+    "total_cost": 5.07154528588409,
+    "coverage": 0.942,
+    "harmful_rate": 0.0452,
+    "harmful_given_release": 0.04798301486199576,
+    "harmful_small": 0.0491041804910418,
+    "harmful_large": 0.03927492447129909,
+    "harmful_highC": 0.047830923248053395,
+    "water": 16.748,
+    "drain": 1.0136852257703914,
+    "states": {
+     "ADVISE": 0.942,
+     "EXPERT": 0.058
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.567141256953344,
+    "total_cost": 7.159941256953344,
+    "coverage": 0.7812,
+    "harmful_rate": 0.0228,
+    "harmful_given_release": 0.029185867895545316,
+    "harmful_small": 0.0185799601857996,
+    "harmful_large": 0.02920443101711984,
+    "harmful_highC": 0.012235817575083427,
+    "water": 16.624,
+    "drain": 0.8785707553356067,
+    "states": {
+     "ABSTAIN": 0.0204,
+     "ADVISE": 0.5484,
+     "CONDITIONAL": 0.0064,
+     "EXPERT": 0.1984,
+     "GUARDED": 0.2264
+    },
+    "acquire_rate": 0.3084
+   }
+  },
+  {
+   "rule": {
+    "regret": 13.224379913838694,
+    "total_cost": 13.224379913838694,
+    "coverage": 1.0,
+    "harmful_rate": 0.1956,
+    "harmful_given_release": 0.1956,
+    "harmful_small": 0.1824866310160428,
+    "harmful_large": 0.2151394422310757,
+    "harmful_highC": 0.24687144482366324,
+    "water": 12.852,
+    "drain": 0.6586786212356477,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 4.749374043156511,
+    "total_cost": 4.749374043156511,
+    "coverage": 1.0,
+    "harmful_rate": 0.06,
+    "harmful_given_release": 0.06,
+    "harmful_small": 0.05614973262032086,
+    "harmful_large": 0.06573705179282868,
+    "harmful_highC": 0.055745164960182024,
+    "water": 16.56,
+    "drain": 1.1125497477420143,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.227875088206239,
+    "total_cost": 5.13987508820624,
+    "coverage": 0.9392,
+    "harmful_rate": 0.0428,
+    "harmful_given_release": 0.04557069846678024,
+    "harmful_small": 0.038101604278074866,
+    "harmful_large": 0.049800796812749,
+    "harmful_highC": 0.03299203640500569,
+    "water": 15.844,
+    "drain": 0.923339578907812,
+    "states": {
+     "ADVISE": 0.9392,
+     "EXPERT": 0.0608
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.8755561412817157,
+    "total_cost": 7.524756141281716,
+    "coverage": 0.7728,
+    "harmful_rate": 0.0276,
+    "harmful_given_release": 0.03571428571428571,
+    "harmful_small": 0.02072192513368984,
+    "harmful_large": 0.037848605577689244,
+    "harmful_highC": 0.013651877133105802,
+    "water": 15.576,
+    "drain": 0.8109368830068262,
+    "states": {
+     "ABSTAIN": 0.0268,
+     "ADVISE": 0.544,
+     "CONDITIONAL": 0.008,
+     "EXPERT": 0.2004,
+     "GUARDED": 0.2208
+    },
+    "acquire_rate": 0.3216
+   }
+  },
+  {
+   "rule": {
+    "regret": 13.807137777778264,
+    "total_cost": 13.807137777778264,
+    "coverage": 1.0,
+    "harmful_rate": 0.2016,
+    "harmful_given_release": 0.2016,
+    "harmful_small": 0.20824881676808654,
+    "harmful_large": 0.19196865817825662,
+    "harmful_highC": 0.2572062084257206,
+    "water": 12.984,
+    "drain": 0.7625784708291149,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 4.697962254792962,
+    "total_cost": 4.697962254792962,
+    "coverage": 1.0,
+    "harmful_rate": 0.056,
+    "harmful_given_release": 0.056,
+    "harmful_small": 0.06558485463150777,
+    "harmful_large": 0.04211557296767875,
+    "harmful_highC": 0.06984478935698447,
+    "water": 17.144,
+    "drain": 1.0963365313733318,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.106080181057916,
+    "total_cost": 4.988080181057915,
+    "coverage": 0.9412,
+    "harmful_rate": 0.0384,
+    "harmful_given_release": 0.040798980025499365,
+    "harmful_small": 0.04462474645030426,
+    "harmful_large": 0.029382957884427033,
+    "harmful_highC": 0.04434589800443459,
+    "water": 16.3,
+    "drain": 0.9598263913862258,
+    "states": {
+     "ADVISE": 0.9412,
+     "EXPERT": 0.0588
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.6945527760096724,
+    "total_cost": 7.557752776009674,
+    "coverage": 0.7652,
+    "harmful_rate": 0.0204,
+    "harmful_given_release": 0.026659696811291166,
+    "harmful_small": 0.01555104800540906,
+    "harmful_large": 0.02742409402546523,
+    "harmful_highC": 0.011086474501108648,
+    "water": 16.292,
+    "drain": 0.8819070713813216,
+    "states": {
+     "ABSTAIN": 0.0196,
+     "ADVISE": 0.5344,
+     "CONDITIONAL": 0.0084,
+     "EXPERT": 0.2152,
+     "GUARDED": 0.2224
+    },
+    "acquire_rate": 0.3176
+   }
+  }
+ ],
+ "shift": [
+  {
+   "rule": {
+    "regret": 16.051893562160505,
+    "total_cost": 16.051893562160505,
+    "coverage": 1.0,
+    "harmful_rate": 0.2408,
+    "harmful_given_release": 0.2408,
+    "harmful_small": 0.2485284499672989,
+    "harmful_large": 0.2286302780638517,
+    "harmful_highC": 0.3097534833869239,
+    "water": 13.284,
+    "drain": 0.424437233661082,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.628001900600016,
+    "total_cost": 5.628001900600016,
+    "coverage": 1.0,
+    "harmful_rate": 0.0768,
+    "harmful_given_release": 0.0768,
+    "harmful_small": 0.07652060170045781,
+    "harmful_large": 0.07723995880535531,
+    "harmful_highC": 0.08252947481243302,
+    "water": 19.316,
+    "drain": 0.9123099119106614,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.777180830022838,
+    "total_cost": 5.401180830022838,
+    "coverage": 0.9584,
+    "harmful_rate": 0.0576,
+    "harmful_given_release": 0.06010016694490818,
+    "harmful_small": 0.05493786788750817,
+    "harmful_large": 0.061791967044284246,
+    "harmful_highC": 0.055734190782422297,
+    "water": 18.304,
+    "drain": 0.6114082726407379,
+    "states": {
+     "ADVISE": 0.9584,
+     "EXPERT": 0.0416
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.461371825510633,
+    "total_cost": 6.629771825510633,
+    "coverage": 0.826,
+    "harmful_rate": 0.0312,
+    "harmful_given_release": 0.03777239709443099,
+    "harmful_small": 0.025506867233485938,
+    "harmful_large": 0.04016477857878476,
+    "harmful_highC": 0.01822079314040729,
+    "water": 18.296,
+    "drain": 0.408182413641066,
+    "states": {
+     "ABSTAIN": 0.0064,
+     "ADVISE": 0.5516,
+     "CONDITIONAL": 0.0084,
+     "EXPERT": 0.1676,
+     "GUARDED": 0.266
+    },
+    "acquire_rate": 0.3272
+   }
+  },
+  {
+   "rule": {
+    "regret": 16.637053707220723,
+    "total_cost": 16.637053707220723,
+    "coverage": 1.0,
+    "harmful_rate": 0.242,
+    "harmful_given_release": 0.242,
+    "harmful_small": 0.2343042071197411,
+    "harmful_large": 0.2544502617801047,
+    "harmful_highC": 0.2956521739130435,
+    "water": 12.936,
+    "drain": 0.44944010056771033,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 6.180321268415238,
+    "total_cost": 6.180321268415238,
+    "coverage": 1.0,
+    "harmful_rate": 0.0888,
+    "harmful_given_release": 0.0888,
+    "harmful_small": 0.08737864077669903,
+    "harmful_large": 0.09109947643979058,
+    "harmful_highC": 0.08369565217391305,
+    "water": 18.82,
+    "drain": 1.1184675283677552,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.830564660371139,
+    "total_cost": 5.532564660371139,
+    "coverage": 0.9532,
+    "harmful_rate": 0.0568,
+    "harmful_given_release": 0.059588753671842215,
+    "harmful_small": 0.05954692556634304,
+    "harmful_large": 0.05235602094240838,
+    "harmful_highC": 0.05217391304347826,
+    "water": 17.624,
+    "drain": 0.6976470258589966,
+    "states": {
+     "ADVISE": 0.9532,
+     "EXPERT": 0.0468
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.578148980090322,
+    "total_cost": 6.901748980090322,
+    "coverage": 0.8144,
+    "harmful_rate": 0.0304,
+    "harmful_given_release": 0.03732809430255403,
+    "harmful_small": 0.02394822006472492,
+    "harmful_large": 0.040837696335078534,
+    "harmful_highC": 0.01847826086956522,
+    "water": 17.684,
+    "drain": 0.5260901606398154,
+    "states": {
+     "ABSTAIN": 0.0084,
+     "ADVISE": 0.5472,
+     "CONDITIONAL": 0.0084,
+     "EXPERT": 0.1772,
+     "GUARDED": 0.2588
+    },
+    "acquire_rate": 0.3328
+   }
+  },
+  {
+   "rule": {
+    "regret": 16.370540827102335,
+    "total_cost": 16.370540827102335,
+    "coverage": 1.0,
+    "harmful_rate": 0.2256,
+    "harmful_given_release": 0.2256,
+    "harmful_small": 0.2200392927308448,
+    "harmful_large": 0.2343268242548818,
+    "harmful_highC": 0.292817679558011,
+    "water": 13.02,
+    "drain": 0.48039957536141775,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.83720765026779,
+    "total_cost": 5.83720765026779,
+    "coverage": 1.0,
+    "harmful_rate": 0.0776,
+    "harmful_given_release": 0.0776,
+    "harmful_small": 0.07400130975769482,
+    "harmful_large": 0.08324768756423433,
+    "harmful_highC": 0.07624309392265194,
+    "water": 19.34,
+    "drain": 1.0000000500518427,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.722624820439152,
+    "total_cost": 5.454624820439152,
+    "coverage": 0.9512,
+    "harmful_rate": 0.0516,
+    "harmful_given_release": 0.05424726661059714,
+    "harmful_small": 0.04977079240340537,
+    "harmful_large": 0.05447070914696814,
+    "harmful_highC": 0.05082872928176796,
+    "water": 18.136,
+    "drain": 0.6543339654543939,
+    "states": {
+     "ADVISE": 0.9512,
+     "EXPERT": 0.0488
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.8017185188713096,
+    "total_cost": 7.091318518871311,
+    "coverage": 0.82,
+    "harmful_rate": 0.0336,
+    "harmful_given_release": 0.04097560975609756,
+    "harmful_small": 0.022920759659463,
+    "harmful_large": 0.050359712230215826,
+    "harmful_highC": 0.020994475138121547,
+    "water": 18.324,
+    "drain": 0.6099191757140882,
+    "states": {
+     "ABSTAIN": 0.0064,
+     "ADVISE": 0.564,
+     "CONDITIONAL": 0.0068,
+     "EXPERT": 0.1736,
+     "GUARDED": 0.2492
+    },
+    "acquire_rate": 0.3428
+   }
+  },
+  {
+   "rule": {
+    "regret": 16.198992048599347,
+    "total_cost": 16.198992048599347,
+    "coverage": 1.0,
+    "harmful_rate": 0.2312,
+    "harmful_given_release": 0.2312,
+    "harmful_small": 0.22864828513786148,
+    "harmful_large": 0.2349457058242843,
+    "harmful_highC": 0.3034330011074197,
+    "water": 13.716,
+    "drain": 0.4006312112852987,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.938924497205732,
+    "total_cost": 5.938924497205732,
+    "coverage": 1.0,
+    "harmful_rate": 0.0796,
+    "harmful_given_release": 0.0796,
+    "harmful_small": 0.07800941492938802,
+    "harmful_large": 0.08193484698914116,
+    "harmful_highC": 0.08416389811738649,
+    "water": 19.384,
+    "drain": 1.0540049282543935,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.7349417781411205,
+    "total_cost": 5.370941778141121,
+    "coverage": 0.9576,
+    "harmful_rate": 0.0528,
+    "harmful_given_release": 0.05513784461152882,
+    "harmful_small": 0.05245460659045057,
+    "harmful_large": 0.05330700888450148,
+    "harmful_highC": 0.058693244739756366,
+    "water": 18.288,
+    "drain": 0.6840788679907591,
+    "states": {
+     "ADVISE": 0.9576,
+     "EXPERT": 0.0424
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.491765156470868,
+    "total_cost": 6.927765156470868,
+    "coverage": 0.8104,
+    "harmful_rate": 0.0296,
+    "harmful_given_release": 0.03652517275419546,
+    "harmful_small": 0.020847343644922665,
+    "harmful_large": 0.04244817374136229,
+    "harmful_highC": 0.0221483942414175,
+    "water": 18.3,
+    "drain": 0.5007253607201312,
+    "states": {
+     "ABSTAIN": 0.0064,
+     "ADVISE": 0.5516,
+     "CONDITIONAL": 0.0092,
+     "EXPERT": 0.1832,
+     "GUARDED": 0.2496
+    },
+    "acquire_rate": 0.344
+   }
+  },
+  {
+   "rule": {
+    "regret": 17.096793806697157,
+    "total_cost": 17.096793806697157,
+    "coverage": 1.0,
+    "harmful_rate": 0.2456,
+    "harmful_given_release": 0.2456,
+    "harmful_small": 0.23717521652231846,
+    "harmful_large": 0.25825825825825827,
+    "harmful_highC": 0.31666666666666665,
+    "water": 12.768,
+    "drain": 0.5563171557085197,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 6.054383353187741,
+    "total_cost": 6.054383353187741,
+    "coverage": 1.0,
+    "harmful_rate": 0.0828,
+    "harmful_given_release": 0.0828,
+    "harmful_small": 0.08461025982678215,
+    "harmful_large": 0.08008008008008008,
+    "harmful_highC": 0.08777777777777777,
+    "water": 19.016,
+    "drain": 1.1600472664084556,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.561434852331248,
+    "total_cost": 5.209434852331248,
+    "coverage": 0.9568,
+    "harmful_rate": 0.0532,
+    "harmful_given_release": 0.05560200668896321,
+    "harmful_small": 0.057961359093937376,
+    "harmful_large": 0.04604604604604605,
+    "harmful_highC": 0.06333333333333334,
+    "water": 17.936,
+    "drain": 0.7621219822097397,
+    "states": {
+     "ADVISE": 0.9568,
+     "EXPERT": 0.0432
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.378997972667996,
+    "total_cost": 6.658597972667995,
+    "coverage": 0.8216,
+    "harmful_rate": 0.0276,
+    "harmful_given_release": 0.03359298928919182,
+    "harmful_small": 0.02465023317788141,
+    "harmful_large": 0.03203203203203203,
+    "harmful_highC": 0.015555555555555555,
+    "water": 17.66,
+    "drain": 0.5579652444610916,
+    "states": {
+     "ABSTAIN": 0.0044,
+     "ADVISE": 0.5632,
+     "CONDITIONAL": 0.0092,
+     "EXPERT": 0.174,
+     "GUARDED": 0.2492
+    },
+    "acquire_rate": 0.3348
+   }
+  },
+  {
+   "rule": {
+    "regret": 16.51308489406021,
+    "total_cost": 16.51308489406021,
+    "coverage": 1.0,
+    "harmful_rate": 0.2392,
+    "harmful_given_release": 0.2392,
+    "harmful_small": 0.23374917925147734,
+    "harmful_large": 0.24769703172978505,
+    "harmful_highC": 0.3161290322580645,
+    "water": 13.62,
+    "drain": 0.49799823300178175,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.6005718504679916,
+    "total_cost": 5.6005718504679916,
+    "coverage": 1.0,
+    "harmful_rate": 0.0744,
+    "harmful_given_release": 0.0744,
+    "harmful_small": 0.06631648063033486,
+    "harmful_large": 0.08700102354145343,
+    "harmful_highC": 0.07311827956989247,
+    "water": 19.18,
+    "drain": 1.1090823465721864,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.549485639327464,
+    "total_cost": 5.221485639327464,
+    "coverage": 0.9552,
+    "harmful_rate": 0.0516,
+    "harmful_given_release": 0.05402010050251256,
+    "harmful_small": 0.04924491135915955,
+    "harmful_large": 0.05527123848515865,
+    "harmful_highC": 0.05591397849462366,
+    "water": 18.164,
+    "drain": 0.7817302251187154,
+    "states": {
+     "ADVISE": 0.9552,
+     "EXPERT": 0.0448
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.5889628841110097,
+    "total_cost": 6.65056288411101,
+    "coverage": 0.8304,
+    "harmful_rate": 0.0336,
+    "harmful_given_release": 0.04046242774566474,
+    "harmful_small": 0.026263952724885097,
+    "harmful_large": 0.04503582395087001,
+    "harmful_highC": 0.026881720430107527,
+    "water": 17.852,
+    "drain": 0.6022541163371855,
+    "states": {
+     "ABSTAIN": 0.008,
+     "ADVISE": 0.5488,
+     "CONDITIONAL": 0.008,
+     "EXPERT": 0.1616,
+     "GUARDED": 0.2736
+    },
+    "acquire_rate": 0.3188
+   }
+  },
+  {
+   "rule": {
+    "regret": 16.03037567086175,
+    "total_cost": 16.03037567086175,
+    "coverage": 1.0,
+    "harmful_rate": 0.23,
+    "harmful_given_release": 0.23,
+    "harmful_small": 0.2273615635179153,
+    "harmful_large": 0.23419689119170983,
+    "harmful_highC": 0.31422271223814774,
+    "water": 13.464,
+    "drain": 0.48442730307062476,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.983311142229112,
+    "total_cost": 5.983311142229112,
+    "coverage": 1.0,
+    "harmful_rate": 0.0856,
+    "harmful_given_release": 0.0856,
+    "harmful_small": 0.08534201954397394,
+    "harmful_large": 0.08601036269430051,
+    "harmful_highC": 0.09812568908489526,
+    "water": 18.728,
+    "drain": 1.115861180238312,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.902210904629316,
+    "total_cost": 5.442210904629316,
+    "coverage": 0.964,
+    "harmful_rate": 0.0592,
+    "harmful_given_release": 0.061410788381742736,
+    "harmful_small": 0.05863192182410423,
+    "harmful_large": 0.06010362694300518,
+    "harmful_highC": 0.07166482910694598,
+    "water": 17.664,
+    "drain": 0.7924087424582945,
+    "states": {
+     "ADVISE": 0.964,
+     "EXPERT": 0.036
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.3943356152315785,
+    "total_cost": 6.583135615231578,
+    "coverage": 0.8268,
+    "harmful_rate": 0.0288,
+    "harmful_given_release": 0.03483309143686502,
+    "harmful_small": 0.021498371335504887,
+    "harmful_large": 0.04041450777202073,
+    "harmful_highC": 0.024255788313120176,
+    "water": 17.756,
+    "drain": 0.5337037200321336,
+    "states": {
+     "ABSTAIN": 0.0044,
+     "ADVISE": 0.5556,
+     "CONDITIONAL": 0.0084,
+     "EXPERT": 0.1688,
+     "GUARDED": 0.2628
+    },
+    "acquire_rate": 0.3284
+   }
+  },
+  {
+   "rule": {
+    "regret": 16.135940775438513,
+    "total_cost": 16.135940775438513,
+    "coverage": 1.0,
+    "harmful_rate": 0.2296,
+    "harmful_given_release": 0.2296,
+    "harmful_small": 0.21582234559333796,
+    "harmful_large": 0.24834749763928235,
+    "harmful_highC": 0.29132947976878615,
+    "water": 13.176,
+    "drain": 0.4316986304468903,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "pipeline": {
+    "regret": 5.835847700581647,
+    "total_cost": 5.835847700581647,
+    "coverage": 1.0,
+    "harmful_rate": 0.0856,
+    "harmful_given_release": 0.0856,
+    "harmful_small": 0.0791117279666898,
+    "harmful_large": 0.09442870632672333,
+    "harmful_highC": 0.09248554913294797,
+    "water": 19.348,
+    "drain": 1.0867795821231538,
+    "states": {
+     "ADVISE": 1.0
+    },
+    "acquire_rate": 0.0
+   },
+   "confgate": {
+    "regret": 4.849977064557963,
+    "total_cost": 5.4619770645579635,
+    "coverage": 0.9592,
+    "harmful_rate": 0.058,
+    "harmful_given_release": 0.060467055879899916,
+    "harmful_small": 0.0520471894517696,
+    "harmful_large": 0.06610009442870633,
+    "harmful_highC": 0.06242774566473988,
+    "water": 18.216,
+    "drain": 0.7672251954150737,
+    "states": {
+     "ADVISE": 0.9592,
+     "EXPERT": 0.0408
+    },
+    "acquire_rate": 0.0
+   },
+   "da": {
+    "regret": 3.565315823823359,
+    "total_cost": 6.856515823823359,
+    "coverage": 0.8192,
+    "harmful_rate": 0.0248,
+    "harmful_given_release": 0.0302734375,
+    "harmful_small": 0.015961138098542677,
+    "harmful_large": 0.036827195467422094,
+    "harmful_highC": 0.016184971098265895,
+    "water": 18.136,
+    "drain": 0.5692710855621784,
+    "states": {
+     "ABSTAIN": 0.0064,
+     "ADVISE": 0.572,
+     "CONDITIONAL": 0.0096,
+     "EXPERT": 0.1744,
+     "GUARDED": 0.2376
+    },
+    "acquire_rate": 0.3376
+   }
+  }
+ ]
+}
